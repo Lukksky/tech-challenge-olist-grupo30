@@ -1,0 +1,9 @@
+tabela,linhas,colunas,chave,chaves_duplicadas,pct_celulas_nulas
+orders,99441,8,order_id,0.0,0.62
+items,112650,7,-,,0.0
+payments,103886,5,-,,0.0
+reviews,99224,7,review_id,814.0,21.01
+customers,99441,5,customer_id,0.0,0.0
+products,32951,9,product_id,0.0,0.83
+sellers,3095,4,seller_id,0.0,0.0
+translation,71,2,-,,0.0

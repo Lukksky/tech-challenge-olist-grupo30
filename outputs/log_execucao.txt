@@ -1,0 +1,2 @@
+Escala monetária corrigida (valores divididos por 100).
+Base de pedidos: 99441 linhas; base de vendedores: 3095 linhas.
